@@ -1,0 +1,6 @@
+admin password123 ADMIN
+logist1 log2024 LOGIST
+guest viewer GUEST
+logist2 log2024 LOGIST
+admin2 pass12345 ADMIN
+guest2 222 GUEST
